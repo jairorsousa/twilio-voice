@@ -1,0 +1,9 @@
+{
+  "name": "prototype/twilio-browser-calls",
+  "description": "Prototype for browser-to-phone calls with PHP and Twilio Voice.",
+  "type": "project",
+  "require": {
+    "php": ">=8.0",
+    "twilio/sdk": "^8.0"
+  }
+}
